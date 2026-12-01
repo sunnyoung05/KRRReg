@@ -1,0 +1,18 @@
+
+Package: KRRReg
+Type: Package
+Title: Kernel Ridge Regression
+Version: 0.1.0
+Authors@R: c(
+    person(
+      "Sunyoung", "Jang",
+      email = "20240769@sungshin.ac.kr",
+      role = c("aut", "cre")
+    )
+  )
+Description: This package provides functions for fitting
+    kernel ridge regression estimators using the Gaussian
+    kernel and predicting response values for new observations.
+License: GPL-3
+Encoding: UTF-8
+RoxygenNote: 7.3.3
